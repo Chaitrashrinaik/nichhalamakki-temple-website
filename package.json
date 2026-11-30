@@ -1,0 +1,13 @@
+{
+  "name": "nichhalamakki-temple-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nichchalamakki Sri Tirumala Venkataramana Temple website with booking and admin panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

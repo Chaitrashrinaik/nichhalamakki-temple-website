@@ -452,7 +452,7 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
-server.listen(PORT, () => {
+server.listen(PORT, "0.0.0.0", () => {
   console.log("◆ ನಿಚ್ಚಲಮಕ್ಕಿ ದೇವಸ್ಥಾನ server → http://localhost:" + PORT);
   console.log("◆ admin panel    → http://localhost:" + PORT + "/admin.html");
   console.log("◆ database       → data/temple.db");
