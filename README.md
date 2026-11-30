@@ -65,8 +65,8 @@ python -m http.server 8080
 
 | ಎಲ್ಲಿ | ಏನು ಬದಲಾಯಿಸಬೇಕು |
 |---|---|
-| `index.html`, `seva.html`, `booking.html`, `about.html`, `contact.html`, `gallery.html` | `nichchalamakki-temple.example` ಅನ್ನು ನಿಮ್ಮ ನಿಜವಾದ ಡೊಮೇನ್ ಹೆಸರಿನಿಂದ ಬದಲಾಯಿಸಿ (canonical + sitemap + OG URLs) |
-| `sitemap.xml` | `https://nichchalamakki-temple.example` → ನಿಮ್ಮ ಡೊಮೇನ್ |
+| `index.html`, `seva.html`, `booking.html`, `about.html`, `contact.html`, `gallery.html` | `nichchalamakki.in` ಅನ್ನು ನಿಮ್ಮ ನಿಜವಾದ ಡೊಮೇನ್ ಹೆಸರಿನಿಂದ ಬದಲಾಯಿಸಿ (canonical + sitemap + OG URLs) |
+| `sitemap.xml` | `https://nichchalamakki.in` → ನಿಮ್ಮ ಡೊಮೇನ್ |
 | `robots.txt` | Sitemap URL → ನಿಮ್ಮ ಡೊಮೇನ್ |
 | `index.html` footer + `contact.html` | ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ಲಿಂಕ್‌ಗಳು (YouTube/Facebook) ಈಗ ಸಾಮಾನ್ಯ URL — ನಿಜವಾದ ಪುಟಗಳಿಗೆ ಬದಲಾಯಿಸಿ |
 | `about.html` | ಉತ್ಸವ ದಿನಾಂಕಗಳು ಸೇರಿಸಿ (ನೀಡಿದ ಮಾಹಿತಿಯಲ್ಲಿ ದಿನಾಂಕಗಳಿಲ್ಲ) |
