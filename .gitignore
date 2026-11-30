@@ -1,0 +1,19 @@
+# Runtime / local data
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Logs / temp
+*.log
+log.txt
+log2.txt
+log3.txt
+server.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
